@@ -1,0 +1,26 @@
+# Ruta absoluta a la carpeta raiz de tus notas dentro del vault
+vault_path: "C:/Users/tu-usuario/path/to/tu-vault/BigSchool"
+
+# Mapa de carpetas a etiquetas: [tag-modulo, tag-tema]
+modulos:
+  "00. Introduccion":
+    - "modulo-00"
+    - "introduccion"
+  "01. IA en el Proceso de Desarrollo":
+    - "modulo-01"
+    - "ia-desarrollo"
+  "02. Modulo 0 Fundamento computacional de software":
+    - "modulo-02"
+    - "fundamentos-computacion"
+  "03. ingenieria de software":
+    - "modulo-03"
+    - "ingenieria-software"
+  "04. Arquitectura de Software":
+    - "modulo-04"
+    - "arquitectura-software"
+  "05. Fundamentos de la IA":
+    - "modulo-05"
+    - "fundamentos-ia"
+  "06. Herramientas":
+    - "modulo-06"
+    - "herramientas"
