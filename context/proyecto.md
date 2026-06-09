@@ -33,10 +33,12 @@ Que todas las notas del vault tengan:
 
 ## Estado del proyecto (junio 2026)
 
-- Modulos en config.yaml: 00 al 06 (7 modulos)
-- Modulos reales en el vault: 00 al 08 (9 modulos) — **07 y 08 no estan en config.yaml aun**
-- Total de notas en el vault: ~278 archivos .md
-- El script funciona; los modulos 07 y 08 necesitan agregarse a config.yaml
+- Modulos en config.yaml: 00 al 08 (9 modulos) — todos mapeados
+- Total de notas en el vault: ~278 archivos .md — todas con frontmatter YAML inyectado
+- MOCs generados por cada modulo
+- 00_INDICE_GLOBAL.md generado
+- Plugin Dataview instalado y funcionando en Obsidian
+- **El proyecto esta completo y operativo**
 
 ## Tecnologia
 

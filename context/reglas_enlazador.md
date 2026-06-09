@@ -53,13 +53,11 @@ antes de inyectar el frontmatter. Esa informacion pasa al YAML.
 
 ## Limitaciones conocidas
 
-- Los modulos 07 y 08 no estan en `config.yaml` — reciben tag `sin-modulo`
 - No detecta notas duplicadas ni conflictos de nombre entre subcarpetas
 - La `fecha` del frontmatter es la fecha de ejecucion, no la fecha original de la nota
 - No actualiza frontmatter existente aunque los metadatos sean incorrectos
 
 ## Pendiente / deuda tecnica
 
-- Agregar modulos 07 y 08 a `config.yaml`
 - Agregar logica para actualizar frontmatter desactualizado (modo --actualizar)
 - Considerar validar que el vault_path existe antes de escanear

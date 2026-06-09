@@ -24,3 +24,9 @@ modulos:
   "06. Herramientas":
     - "modulo-06"
     - "herramientas"
+  "07. Flujo de Desarrollo con IA":
+    - "modulo-07"
+    - "flujo-desarrollo-ia"
+  "08. Calidad":
+    - "modulo-08"
+    - "calidad"
